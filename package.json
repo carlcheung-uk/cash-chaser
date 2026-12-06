@@ -1,0 +1,23 @@
+{
+  "name": "cash-chaser",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cash Chaser — a credit-control browser game for Kestrel & Wold Trading.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  },
+  "dependencies": {
+    "@fontsource/fraunces": "^5.2.8",
+    "@fontsource/outfit": "^5.2.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

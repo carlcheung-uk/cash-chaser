@@ -1,0 +1,5 @@
+export const AUTOMATION_HINT = 'Automation cut this job by about 90%'
+export const CREDIT_LINE = 'Built by Carl Cheung, based on real credit control and automation work'
+export const FOOTER_LINE = 'Built with AI tools (Grok Bot and Cursor)'
+export const HIGH_SCORE_KEY = 'cash-chaser-high-score'
+export const MUTE_KEY = 'cash-chaser-muted'
